@@ -1,0 +1,11 @@
+trans_output/
+models/
+__pycache__/
+.pytest_cache/
+.venv/
+*.log
+*.mp3
+*.wav
+*.m4a
+*.mp4
+*.flac
